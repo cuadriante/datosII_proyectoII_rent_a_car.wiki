@@ -10,4 +10,4 @@ Aquí se encuentran todos los recursos que tratan la documentación del proyecto
 
 [Algoritmos desarrollados](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/wiki/Algoritmos-Desarrollados)
 
-[Problemas Encontrados]
+[Problemas Encontrados](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/issues)
