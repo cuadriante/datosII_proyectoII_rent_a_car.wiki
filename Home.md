@@ -8,6 +8,6 @@ Aquí se encuentran todos los recursos que tratan la documentación del proyecto
 
 [Estructuras de Datos desarrolladas](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/wiki/Estructuras-de-Datos-Desarrolladas)
 
-[Algoritmos desarrollados]
+[Algoritmos desarrollados](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/wiki/Algoritmos-Desarrollados)
 
 [Problemas Encontrados]
