@@ -6,7 +6,7 @@ Se utilizaron clases para el desarrollo del trabajo que facilitaron la generaci�
 
 ## Struct
 
-Se utilizó una estructura con dos funciones adicionales para construir el algoritmo Backtracking. Primero se declaran las tres variables de importancia: el arreglo path, la longitud y el costo de gasolina máximo. Luego, se aloca ese path en memoria con la cantidad de rutas o caminos que tiene. Finalmente, se realiza el algoritmo de Backtracking utilizando una función recursiva. Primero, guarda la longitud del camino y luego entra en la revisión de cada camino recursivamente hasta encontrar el mejor camino, el cual retorna. Si no encuentra uno, es decir, si la ciudad seleccionada no tiene caminos hacia ella, retorna un valor de 1000.
+Se utilizó una estructura con dos funciones adicionales para construir el algoritmo Backtracking. Primero se declaran las tres variables de importancia: el arreglo path, la longitud y el costo de gasolina máximo. Luego, se aloca ese path en memoria con la cantidad de rutas o caminos que tiene. Finalmente, se realiza el algoritmo de Backtracking utilizando una función recursiva.
 
 [imagen final Path.cpp 1]
 [imagen final Path.cpp 2]
