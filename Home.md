@@ -6,7 +6,7 @@ Aquí se encuentran todos los recursos que tratan la documentación del proyecto
 
 [Diagrama de Clases](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/wiki/Diagramas-de-Clases)
 
-[Estructuras de Datos desarrolladas]
+[Estructuras de Datos desarrolladas](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/wiki/Estructuras-de-Datos-Desarrolladas)
 
 [Algoritmos desarrollados]
 
