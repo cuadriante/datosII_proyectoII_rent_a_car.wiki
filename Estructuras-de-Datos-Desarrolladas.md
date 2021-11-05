@@ -16,3 +16,6 @@ Se utilizó una estructura con dos funciones adicionales para construir el algor
 ![struct](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/blob/master/struct.png)
 
 _Figura 3. Estructura y función auxiliar para el algoritmo de Backtracking._
+## POO 
+
+Se utilizaron objetos como botones y textboxes para poder movilizar el GUI y los objetos en la pantalla. Cada uno tiene su clase y header lo cual mediante metodos de reestructuracion se manejan las aristas y nodos del grafo despues del algoritmo de BackTracking.
