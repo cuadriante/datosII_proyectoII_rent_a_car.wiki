@@ -1,1 +1,1 @@
-![Diagrama de Clases](https://github.com/cuadriante/datosII_proyectoII_rent_a_car/blob/master/FC02B5aX0AA6nfB.png)
+[Diagrama de Clases en LucidChart](https://lucid.app/lucidchart/91c01547-158c-483c-91b1-3c5d973d27f3/edit?invitationId=inv_97944c9f-742d-4ae3-8c57-3a2f8b249fd3&page=0_0#)
